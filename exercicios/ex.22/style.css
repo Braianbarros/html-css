@@ -1,0 +1,60 @@
+@charset "UTF-8"
+*{
+
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+    margin: auto;
+    padding: 5px
+    
+}
+h1{
+    color: rgb(216, 223, 230);
+    text-shadow: 1px 1px 5px black;
+}
+section{
+    font-family: cursive,serif;
+    color: white;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: rgb(33, 58, 8);
+    margin: 15px;
+}
+main{
+    border-radius: 15px;
+    padding: 5px;
+    margin: 5px;
+    background-color: rgb(35, 70, 58);
+}
+h2{
+   
+    text-shadow: 1px 1px 2px rgb(20, 168, 131);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#p2{
+    background-color:rgb(11, 26, 21) ;
+    color: aliceblue;
+    padding: 5px;
+    border-radius: 10px;
+    font-family: arial,serif;
+
+}
+p{
+    margin: auto;
+    display: inline-block;
+}
+
+ body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(134, 209, 183)
+ }
+
+ header{
+    background-color: cadetblue;
+    text-align: center;
+     margin: 5px;
+    padding: 5px;
+    border-radius: 15px;
+ }

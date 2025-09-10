@@ -1,0 +1,21 @@
+body{
+
+    background-color: rgb(59, 83, 95);
+    font-family: cursive; 
+   
+
+}
+h1{
+    color: rgb(9, 36, 126);
+    text-align: center;
+}
+h2{
+    text-align:center;    
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+img{
+    font-size: 50px;
+}

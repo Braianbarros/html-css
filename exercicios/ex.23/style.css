@@ -1,0 +1,66 @@
+@charset "UTF-8";
+
+*{
+
+}
+:root{
+    --cor01: #00FF56;
+    --cor02: #157614;
+    --cor03: #01f0AA;
+    --cor04: #00f005;
+    
+    --fonte-padrão: arial,serif;
+    --fonte-principal: 'android'
+}
+header >p{
+    background-color: #fefefe;
+    font-family: var(--fonte-padrão);
+    color: black;
+}
+header >h1{
+    color: white;
+    font-family:var(--fonte-padrão) ;
+    text-align: center;
+}
+header{
+    padding-bottom: 15px;
+    background-color: var(--cor02);
+}
+nav > a{
+    
+    padding: 5px;
+}
+nav{
+    
+   background-color: rgb(36, 189, 122);
+}
+ul{
+  
+    background-color: rgba(84, 82, 82, 0.155);
+}
+p{
+    background-color:rgb(203, 203, 203);
+}
+.vd{
+    box-shadow: 3px 3px 3px white;
+    background-color: var(--cor02);
+    text-align: center;
+}
+main{
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.356);
+    border-radius: 0px 0px 10px 10px;
+    padding: 20px;
+    margin: auto;
+    max-width: 800px;
+    min-width: 375;
+    background-color: white;
+    margin-bottom: 20px;
+}
+.img{
+    text-align: center;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #00FF56;
+}
